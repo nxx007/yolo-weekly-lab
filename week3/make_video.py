@@ -11,7 +11,7 @@ h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
 # 定义视频写入器，20帧/秒，视频尺寸为摄像头尺寸
 writer = cv2.VideoWriter('detect_video.mp4',
                          cv2.VideoWriter_fourcc(*'mp4v'), 20, (w, h))
-#无限循环一遍遍的处理每一帧
+#无限循环处理每一帧
 while True:
     #读取每一帧画面，如果没有画面，也就是返回的ret为False，就跳出死循环
     ret, frame = cap.read()

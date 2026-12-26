@@ -4,7 +4,7 @@ __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
 
-# 模型权重与媒体大文件（不入库，README 说明获取方式）
+# 模型权重与媒体大文件
 *.pt
 *.pth
 *.onnx
