@@ -1,0 +1,27 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 模型权重与媒体大文件（不入库，README 说明获取方式）
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# 运行输出
+runs/
+output/
+detect_video.mp4
+报告截图/
+
+# 虚拟环境与编辑器配置
+.venv/
+venv/
+.vscode/
+.idea/
